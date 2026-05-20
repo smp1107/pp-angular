@@ -1,0 +1,44 @@
+{
+  "cellars": [
+    {
+      "id": "1",
+      "name": "Cabernet Cellar",
+      "wineType": "reds",
+      "capacity": 100
+    },
+    {
+      "id": "2",
+      "name": "White Collection",
+      "wineType": "whites",
+      "capacity": 80
+    }
+  ],
+  "preservations": [
+    {
+      "id": "pLIdd5CFIDk",
+      "wineType": "port",
+      "quantity": 5
+    },
+    {
+      "id": "f0p9OY9ti1g",
+      "wineType": "reds",
+      "quantity": 10
+    },
+    {
+      "id": "LwwmJk8R5Vg",
+      "wineType": "",
+      "quantity": 0
+    },
+    {
+      "id": "17uCIItvC00",
+      "wineType": "rose",
+      "quantity": 10
+    },
+    {
+      "id": "t16bCSCGNd0",
+      "wineType": "dessert",
+      "quantity": 67
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
